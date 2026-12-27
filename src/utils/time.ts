@@ -104,21 +104,36 @@ export function taipeiInputToThingSpeakUtc(taipeiLocalValue: string): string | n
 }
 
 /**
+ * 將毫秒時間戳轉為台灣時區的 <input type="datetime-local"> 格式 ("YYYY-MM-DDTHH:mm")
+ */
+export function msToTaipeiInput(timestampMs: number): string {
+  const p = extractTaipeiParts(timestampMs);
+  if (!p) return '';
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
+}
+
+/**
+ * 台灣時區簡短日期時間：「2026/12/27 21:53」
+ */
+export function formatTaipeiMinute(input: string | number | Date): string {
+  const p = extractTaipeiParts(input);
+  if (!p) return '無效時間';
+  return `${p.year}/${p.month}/${p.day} ${p.hour}:${p.minute}`;
+}
+
+/**
  * 產生預設台灣時間區間供 <input type="datetime-local"> 使用
  */
-export function getDefaultTaipeiRangeInputs(hoursBack = 6): { start: string; end: string } {
-  const now = Date.now();
-  const startMs = now - hoursBack * 60 * 60 * 1000;
-
-  const toInputStr = (ms: number) => {
-    const p = extractTaipeiParts(ms);
-    if (!p) return '';
-    return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`;
-  };
+export function getDefaultTaipeiRangeInputs(
+  hoursBack = 6,
+  anchorMs = Date.now(),
+): { start: string; end: string } {
+  const safeEndMs = Math.min(anchorMs, Date.now());
+  const startMs = safeEndMs - hoursBack * 60 * 60 * 1000;
 
   return {
-    start: toInputStr(startMs),
-    end: toInputStr(now),
+    start: msToTaipeiInput(startMs),
+    end: msToTaipeiInput(safeEndMs),
   };
 }
 

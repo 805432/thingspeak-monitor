@@ -63,6 +63,49 @@ function buildThingSpeakUrl(config: ChannelConfig, options?: QueryOptions): stri
   return `${base}?${params.toString()}`;
 }
 
+const earliestEntryCache = new Map<string, number>();
+
+async function fetchEarliestEntryMs(
+  config: ChannelConfig,
+  meta: ThingSpeakChannelMeta | null,
+): Promise<number | null> {
+  const cached = earliestEntryCache.get(config.id);
+  if (cached !== undefined) return cached;
+
+  try {
+    const params = new URLSearchParams();
+    if (config.apiKey?.trim()) {
+      params.set('api_key', config.apiKey.trim());
+    }
+    const qs = params.toString();
+    const url = `https://api.thingspeak.com/channels/${encodeURIComponent(config.id)}/feeds/1.json${
+      qs ? `?${qs}` : ''
+    }`;
+    const resp = await fetch(url);
+    if (resp.ok) {
+      const firstFeed = (await resp.json()) as { created_at?: string } | null;
+      if (firstFeed?.created_at) {
+        const ms = new Date(firstFeed.created_at).getTime();
+        if (!Number.isNaN(ms)) {
+          earliestEntryCache.set(config.id, ms);
+          return ms;
+        }
+      }
+    }
+  } catch {
+    // 若離線或無 entry_id=1，退回使用 channel.created_at
+  }
+
+  if (meta?.created_at) {
+    const fallbackMs = new Date(meta.created_at).getTime();
+    if (!Number.isNaN(fallbackMs)) {
+      earliestEntryCache.set(config.id, fallbackMs);
+      return fallbackMs;
+    }
+  }
+  return null;
+}
+
 async function fetchFallbackPayload(channelId: string): Promise<ThingSpeakResponse | null> {
   try {
     const resp = await fetch(`./fallback/channel-${encodeURIComponent(channelId)}.json`);
@@ -179,6 +222,7 @@ export async function fetchStationDataset(
       filteredReadings: [],
       latest: null,
       previous: null,
+      earliestTimestampMs: null,
       stats: computeChannelStats([]),
       source: 'live',
       fetchedAtMs: Date.now(),
@@ -190,6 +234,10 @@ export async function fetchStationDataset(
   const filteredReadings = applyNumericThresholds(readings, options);
   const latest = readings.length > 0 ? readings[readings.length - 1] : null;
   const previous = readings.length > 1 ? readings[readings.length - 2] : null;
+  const earliestTimestampMs =
+    (await fetchEarliestEntryMs(config, payload.channel ?? null)) ??
+    readings[0]?.timestampMs ??
+    null;
 
   return {
     config,
@@ -198,6 +246,7 @@ export async function fetchStationDataset(
     filteredReadings,
     latest,
     previous,
+    earliestTimestampMs,
     stats: computeChannelStats(filteredReadings),
     source,
     fetchedAtMs: Date.now(),

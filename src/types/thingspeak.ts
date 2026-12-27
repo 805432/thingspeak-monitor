@@ -115,6 +115,8 @@ export interface StationDataset {
   filteredReadings: NormalizedReading[];
   latest: NormalizedReading | null;
   previous: NormalizedReading | null;
+  /** 該 Channel 資料庫最早可查紀錄時間戳 (ms)，用於鎖定日期選擇器下限 */
+  earliestTimestampMs: number | null;
   stats: ChannelStats;
   source: 'live' | 'fallback';
   fetchedAtMs: number;

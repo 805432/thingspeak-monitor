@@ -14,6 +14,7 @@ import { useChannelData } from './hooks/useChannelData';
 import { useChannels } from './hooks/useChannels';
 import { usePwaInstall } from './hooks/usePwaInstall';
 import { exportReadingsToCsv } from './utils/csv';
+import { getDefaultTaipeiRangeInputs } from './utils/time';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<DataViewTab>('charts');
@@ -159,6 +160,8 @@ export function App() {
                   stationCount={enabledChannels.length}
                   totalCount={activeDataset?.readings.length ?? 0}
                   filteredCount={activeDataset?.filteredReadings.length ?? 0}
+                  earliestMs={activeDataset?.earliestTimestampMs ?? null}
+                  latestMs={latest?.timestampMs ?? null}
                   onExportCsv={() =>
                     exportReadingsToCsv(
                       selectedChannel.alias,
@@ -175,6 +178,19 @@ export function App() {
                   allDatasets={datasets}
                   channels={enabledChannels}
                   compareMode={compareMode}
+                  onJumpToLatest={() => {
+                    const anchor = latest?.timestampMs ?? Date.now();
+                    const { start, end } = getDefaultTaipeiRangeInputs(24, anchor);
+                    setQuery((prev) => ({
+                      ...prev,
+                      startTaipei: start,
+                      endTaipei: end,
+                      tempMin: '',
+                      tempMax: '',
+                      humMin: '',
+                      humMax: '',
+                    }));
+                  }}
                 />
               ) : (
                 <HistoryTable

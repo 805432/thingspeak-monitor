@@ -20,6 +20,7 @@ interface HistoryChartsProps {
   allDatasets: Record<string, StationDataset>;
   channels: ChannelConfig[];
   compareMode: boolean;
+  onJumpToLatest?: () => void;
 }
 
 interface ComparePoint {
@@ -130,6 +131,7 @@ export function HistoryCharts({
   allDatasets,
   channels,
   compareMode,
+  onJumpToLatest,
 }: HistoryChartsProps) {
   const gridColor = '#E2E8F0';
   const axisColor = '#64748B';
@@ -247,9 +249,19 @@ export function HistoryCharts({
         <p className="text-base font-semibold text-slate-700">
           目前查詢條件下無相符的溫濕度紀錄
         </p>
-        <p className="mt-1 text-xs text-slate-500">
-          請嘗試放寬日期時間區間、調整最新筆數或清除數值篩選門檻。
+        <p className="mt-1.5 max-w-md text-xs leading-relaxed text-slate-500">
+          該時間區段感測器可能處於停機未回傳的空窗期，或數值篩選門檻過嚴。
         </p>
+        {onJumpToLatest && (
+          <button
+            type="button"
+            onClick={onJumpToLatest}
+            className="mt-4 inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#0B57A4] px-4 py-2 text-xs font-semibold text-white shadow-xs transition hover:bg-[#094786]"
+          >
+            <RotateCcw className="h-3.5 w-3.5" />
+            <span>跳回最新有資料時段（近 24 小時）</span>
+          </button>
+        )}
       </div>
     );
   }
