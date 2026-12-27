@@ -1,0 +1,1818 @@
+{
+  "channel": {
+    "name": "宜蘭",
+    "created_at": "2019-03-11T16:11:01Z",
+    "updated_at": "2026-12-23T05:37:13Z",
+    "id": 726135,
+    "last_entry_id": 36493,
+    "latitude": "24.756399",
+    "longitude": "121.7609017",
+    "field1": "溫度",
+    "field2": "濕度",
+    "field3": "Field Label 3",
+    "field5": "Field Label 5",
+    "field6": "Field Label 6"
+  },
+  "feeds": [
+    {
+      "created_at": "2026-12-23T12:05:56Z",
+      "entry_id": 36294,
+      "field1": "20.1",
+      "field2": "86",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:06:58Z",
+      "entry_id": 36295,
+      "field1": "19.3",
+      "field2": "84",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:07:58Z",
+      "entry_id": 36296,
+      "field1": "18.9",
+      "field2": "84",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:08:59Z",
+      "entry_id": 36297,
+      "field1": "20.6",
+      "field2": "83",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:10:00Z",
+      "entry_id": 36298,
+      "field1": "20.4",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:11:01Z",
+      "entry_id": 36299,
+      "field1": "19.0",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:12:02Z",
+      "entry_id": 36300,
+      "field1": "19.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:13:03Z",
+      "entry_id": 36301,
+      "field1": "20.2",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:14:04Z",
+      "entry_id": 36302,
+      "field1": "19.5",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:15:05Z",
+      "entry_id": 36303,
+      "field1": "19.0",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:16:06Z",
+      "entry_id": 36304,
+      "field1": "18.7",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:17:07Z",
+      "entry_id": 36305,
+      "field1": "19.0",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:18:08Z",
+      "entry_id": 36306,
+      "field1": "19.2",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:19:09Z",
+      "entry_id": 36307,
+      "field1": "19.5",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:20:10Z",
+      "entry_id": 36308,
+      "field1": "19.9",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:21:11Z",
+      "entry_id": 36309,
+      "field1": "19.1",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:22:12Z",
+      "entry_id": 36310,
+      "field1": "18.8",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:23:13Z",
+      "entry_id": 36311,
+      "field1": "19.3",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:24:14Z",
+      "entry_id": 36312,
+      "field1": "18.6",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:25:16Z",
+      "entry_id": 36313,
+      "field1": "19.9",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:26:16Z",
+      "entry_id": 36314,
+      "field1": "20.3",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:27:17Z",
+      "entry_id": 36315,
+      "field1": "20.1",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:28:18Z",
+      "entry_id": 36316,
+      "field1": "19.0",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:29:19Z",
+      "entry_id": 36317,
+      "field1": "18.6",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:30:20Z",
+      "entry_id": 36318,
+      "field1": "18.9",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:31:21Z",
+      "entry_id": 36319,
+      "field1": "18.4",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:32:22Z",
+      "entry_id": 36320,
+      "field1": "18.7",
+      "field2": "94",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:33:23Z",
+      "entry_id": 36321,
+      "field1": "20.0",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:34:24Z",
+      "entry_id": 36322,
+      "field1": "18.8",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:35:25Z",
+      "entry_id": 36323,
+      "field1": "20.0",
+      "field2": "94",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:36:27Z",
+      "entry_id": 36324,
+      "field1": "19.6",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:37:27Z",
+      "entry_id": 36325,
+      "field1": "19.6",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:38:28Z",
+      "entry_id": 36326,
+      "field1": "18.8",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:39:29Z",
+      "entry_id": 36327,
+      "field1": "18.4",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:40:30Z",
+      "entry_id": 36328,
+      "field1": "18.9",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:41:31Z",
+      "entry_id": 36329,
+      "field1": "19.6",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:42:32Z",
+      "entry_id": 36330,
+      "field1": "20.0",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:43:33Z",
+      "entry_id": 36331,
+      "field1": "18.7",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:44:36Z",
+      "entry_id": 36332,
+      "field1": "19.8",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:45:37Z",
+      "entry_id": 36333,
+      "field1": "19.4",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:46:39Z",
+      "entry_id": 36334,
+      "field1": "18.6",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:47:39Z",
+      "entry_id": 36335,
+      "field1": "18.4",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:48:40Z",
+      "entry_id": 36336,
+      "field1": "19.0",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:49:41Z",
+      "entry_id": 36337,
+      "field1": "19.6",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:50:42Z",
+      "entry_id": 36338,
+      "field1": "18.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:51:43Z",
+      "entry_id": 36339,
+      "field1": "18.5",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:52:44Z",
+      "entry_id": 36340,
+      "field1": "18.9",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:53:45Z",
+      "entry_id": 36341,
+      "field1": "18.7",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:54:46Z",
+      "entry_id": 36342,
+      "field1": "19.8",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:55:47Z",
+      "entry_id": 36343,
+      "field1": "19.5",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:56:48Z",
+      "entry_id": 36344,
+      "field1": "19.6",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:57:49Z",
+      "entry_id": 36345,
+      "field1": "19.7",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:58:50Z",
+      "entry_id": 36346,
+      "field1": "18.7",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T12:59:51Z",
+      "entry_id": 36347,
+      "field1": "18.5",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:00:52Z",
+      "entry_id": 36348,
+      "field1": "18.2",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:01:53Z",
+      "entry_id": 36349,
+      "field1": "18.7",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:02:54Z",
+      "entry_id": 36350,
+      "field1": "18.0",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:03:55Z",
+      "entry_id": 36351,
+      "field1": "18.9",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:04:56Z",
+      "entry_id": 36352,
+      "field1": "19.8",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:05:57Z",
+      "entry_id": 36353,
+      "field1": "18.4",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:06:59Z",
+      "entry_id": 36354,
+      "field1": "19.7",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:07:59Z",
+      "entry_id": 36355,
+      "field1": "19.7",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:09:00Z",
+      "entry_id": 36356,
+      "field1": "19.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:10:02Z",
+      "entry_id": 36357,
+      "field1": "18.1",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:11:02Z",
+      "entry_id": 36358,
+      "field1": "18.4",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:12:03Z",
+      "entry_id": 36359,
+      "field1": "19.3",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:13:04Z",
+      "entry_id": 36360,
+      "field1": "18.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:14:05Z",
+      "entry_id": 36361,
+      "field1": "19.2",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:15:06Z",
+      "entry_id": 36362,
+      "field1": "19.4",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:16:07Z",
+      "entry_id": 36363,
+      "field1": "17.9",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:17:08Z",
+      "entry_id": 36364,
+      "field1": "19.4",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:18:09Z",
+      "entry_id": 36365,
+      "field1": "19.3",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:19:10Z",
+      "entry_id": 36366,
+      "field1": "18.8",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:20:11Z",
+      "entry_id": 36367,
+      "field1": "18.3",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:21:12Z",
+      "entry_id": 36368,
+      "field1": "18.8",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:22:13Z",
+      "entry_id": 36369,
+      "field1": "18.2",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:23:14Z",
+      "entry_id": 36370,
+      "field1": "18.8",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:24:15Z",
+      "entry_id": 36371,
+      "field1": "19.3",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:25:16Z",
+      "entry_id": 36372,
+      "field1": "18.9",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:26:17Z",
+      "entry_id": 36373,
+      "field1": "19.4",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:27:18Z",
+      "entry_id": 36374,
+      "field1": "19.4",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:28:19Z",
+      "entry_id": 36375,
+      "field1": "17.9",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:29:20Z",
+      "entry_id": 36376,
+      "field1": "19.5",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:30:21Z",
+      "entry_id": 36377,
+      "field1": "19.6",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:31:22Z",
+      "entry_id": 36378,
+      "field1": "18.9",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:32:23Z",
+      "entry_id": 36379,
+      "field1": "18.8",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:33:24Z",
+      "entry_id": 36380,
+      "field1": "18.6",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:34:25Z",
+      "entry_id": 36381,
+      "field1": "18.7",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:35:26Z",
+      "entry_id": 36382,
+      "field1": "18.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:36:28Z",
+      "entry_id": 36383,
+      "field1": "19.5",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:37:28Z",
+      "entry_id": 36384,
+      "field1": "19.3",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:38:29Z",
+      "entry_id": 36385,
+      "field1": "19.6",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:39:30Z",
+      "entry_id": 36386,
+      "field1": "18.3",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:40:31Z",
+      "entry_id": 36387,
+      "field1": "19.2",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:41:32Z",
+      "entry_id": 36388,
+      "field1": "19.1",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:42:33Z",
+      "entry_id": 36389,
+      "field1": "19.2",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:43:36Z",
+      "entry_id": 36390,
+      "field1": "18.8",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:44:37Z",
+      "entry_id": 36391,
+      "field1": "19.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:45:38Z",
+      "entry_id": 36392,
+      "field1": "18.8",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:46:39Z",
+      "entry_id": 36393,
+      "field1": "19.8",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:47:40Z",
+      "entry_id": 36394,
+      "field1": "18.8",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:48:42Z",
+      "entry_id": 36395,
+      "field1": "19.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:49:36Z",
+      "entry_id": 36396,
+      "field1": "19.8",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:50:37Z",
+      "entry_id": 36397,
+      "field1": "19.1",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:51:38Z",
+      "entry_id": 36398,
+      "field1": "19.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:52:39Z",
+      "entry_id": 36399,
+      "field1": "19.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:53:40Z",
+      "entry_id": 36400,
+      "field1": "19.4",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:54:41Z",
+      "entry_id": 36401,
+      "field1": "18.1",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:55:42Z",
+      "entry_id": 36402,
+      "field1": "19.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:56:43Z",
+      "entry_id": 36403,
+      "field1": "19.5",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:57:44Z",
+      "entry_id": 36404,
+      "field1": "19.0",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:58:45Z",
+      "entry_id": 36405,
+      "field1": "18.7",
+      "field2": "86",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T13:59:46Z",
+      "entry_id": 36406,
+      "field1": "19.0",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:00:47Z",
+      "entry_id": 36407,
+      "field1": "18.9",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:01:48Z",
+      "entry_id": 36408,
+      "field1": "18.7",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:02:49Z",
+      "entry_id": 36409,
+      "field1": "19.6",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:03:50Z",
+      "entry_id": 36410,
+      "field1": "18.1",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:04:51Z",
+      "entry_id": 36411,
+      "field1": "18.0",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:05:52Z",
+      "entry_id": 36412,
+      "field1": "18.4",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:06:54Z",
+      "entry_id": 36413,
+      "field1": "18.5",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:07:54Z",
+      "entry_id": 36414,
+      "field1": "19.6",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:08:55Z",
+      "entry_id": 36415,
+      "field1": "19.3",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:09:56Z",
+      "entry_id": 36416,
+      "field1": "19.2",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:10:57Z",
+      "entry_id": 36417,
+      "field1": "18.1",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:11:58Z",
+      "entry_id": 36418,
+      "field1": "18.4",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:12:59Z",
+      "entry_id": 36419,
+      "field1": "19.1",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:14:00Z",
+      "entry_id": 36420,
+      "field1": "19.1",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:15:02Z",
+      "entry_id": 36421,
+      "field1": "18.7",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:16:02Z",
+      "entry_id": 36422,
+      "field1": "18.1",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:17:03Z",
+      "entry_id": 36423,
+      "field1": "18.6",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:18:04Z",
+      "entry_id": 36424,
+      "field1": "18.1",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:19:05Z",
+      "entry_id": 36425,
+      "field1": "19.6",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:20:06Z",
+      "entry_id": 36426,
+      "field1": "18.1",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:21:07Z",
+      "entry_id": 36427,
+      "field1": "18.7",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:22:08Z",
+      "entry_id": 36428,
+      "field1": "19.3",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:23:09Z",
+      "entry_id": 36429,
+      "field1": "18.4",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:24:10Z",
+      "entry_id": 36430,
+      "field1": "19.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:25:11Z",
+      "entry_id": 36431,
+      "field1": "18.7",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:26:12Z",
+      "entry_id": 36432,
+      "field1": "18.6",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:27:13Z",
+      "entry_id": 36433,
+      "field1": "19.5",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:28:14Z",
+      "entry_id": 36434,
+      "field1": "18.7",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:29:15Z",
+      "entry_id": 36435,
+      "field1": "19.3",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:30:16Z",
+      "entry_id": 36436,
+      "field1": "18.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:31:17Z",
+      "entry_id": 36437,
+      "field1": "19.0",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:32:18Z",
+      "entry_id": 36438,
+      "field1": "17.8",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:33:19Z",
+      "entry_id": 36439,
+      "field1": "17.9",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:34:20Z",
+      "entry_id": 36440,
+      "field1": "19.3",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:35:21Z",
+      "entry_id": 36441,
+      "field1": "18.3",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:36:23Z",
+      "entry_id": 36442,
+      "field1": "17.9",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:37:23Z",
+      "entry_id": 36443,
+      "field1": "18.9",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:38:24Z",
+      "entry_id": 36444,
+      "field1": "19.3",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:39:25Z",
+      "entry_id": 36445,
+      "field1": "18.5",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:40:26Z",
+      "entry_id": 36446,
+      "field1": "18.5",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:41:27Z",
+      "entry_id": 36447,
+      "field1": "18.8",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:42:28Z",
+      "entry_id": 36448,
+      "field1": "19.1",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:43:29Z",
+      "entry_id": 36449,
+      "field1": "19.5",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:44:30Z",
+      "entry_id": 36450,
+      "field1": "17.7",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:45:31Z",
+      "entry_id": 36451,
+      "field1": "17.6",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:46:32Z",
+      "entry_id": 36452,
+      "field1": "18.0",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:47:33Z",
+      "entry_id": 36453,
+      "field1": "18.8",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:48:36Z",
+      "entry_id": 36454,
+      "field1": "18.6",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:49:37Z",
+      "entry_id": 36455,
+      "field1": "19.3",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:50:38Z",
+      "entry_id": 36456,
+      "field1": "18.0",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:51:39Z",
+      "entry_id": 36457,
+      "field1": "18.3",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:52:40Z",
+      "entry_id": 36458,
+      "field1": "18.2",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:53:41Z",
+      "entry_id": 36459,
+      "field1": "18.6",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:54:42Z",
+      "entry_id": 36460,
+      "field1": "18.4",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:55:43Z",
+      "entry_id": 36461,
+      "field1": "18.9",
+      "field2": "87",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:56:44Z",
+      "entry_id": 36462,
+      "field1": "18.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:57:45Z",
+      "entry_id": 36463,
+      "field1": "17.9",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:58:46Z",
+      "entry_id": 36464,
+      "field1": "18.6",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T14:59:47Z",
+      "entry_id": 36465,
+      "field1": "18.7",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:00:48Z",
+      "entry_id": 36466,
+      "field1": "17.6",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:01:49Z",
+      "entry_id": 36467,
+      "field1": "18.6",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:02:50Z",
+      "entry_id": 36468,
+      "field1": "19.0",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:03:51Z",
+      "entry_id": 36469,
+      "field1": "17.9",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:04:52Z",
+      "entry_id": 36470,
+      "field1": "18.8",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:05:53Z",
+      "entry_id": 36471,
+      "field1": "18.7",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:06:55Z",
+      "entry_id": 36472,
+      "field1": "18.4",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:07:55Z",
+      "entry_id": 36473,
+      "field1": "18.0",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:08:56Z",
+      "entry_id": 36474,
+      "field1": "18.2",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:09:57Z",
+      "entry_id": 36475,
+      "field1": "18.1",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:10:58Z",
+      "entry_id": 36476,
+      "field1": "17.8",
+      "field2": "89",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:11:59Z",
+      "entry_id": 36477,
+      "field1": "17.8",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:13:00Z",
+      "entry_id": 36478,
+      "field1": "18.9",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:14:01Z",
+      "entry_id": 36479,
+      "field1": "18.1",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:15:02Z",
+      "entry_id": 36480,
+      "field1": "18.6",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:16:03Z",
+      "entry_id": 36481,
+      "field1": "17.9",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:17:04Z",
+      "entry_id": 36482,
+      "field1": "17.4",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:18:05Z",
+      "entry_id": 36483,
+      "field1": "18.4",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:19:06Z",
+      "entry_id": 36484,
+      "field1": "19.2",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:20:07Z",
+      "entry_id": 36485,
+      "field1": "17.4",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:21:08Z",
+      "entry_id": 36486,
+      "field1": "17.5",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:22:09Z",
+      "entry_id": 36487,
+      "field1": "19.1",
+      "field2": "91",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:23:10Z",
+      "entry_id": 36488,
+      "field1": "18.0",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:24:11Z",
+      "entry_id": 36489,
+      "field1": "17.7",
+      "field2": "88",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:25:12Z",
+      "entry_id": 36490,
+      "field1": "18.8",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:26:13Z",
+      "entry_id": 36491,
+      "field1": "17.9",
+      "field2": "90",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:26:36Z",
+      "entry_id": 36492,
+      "field1": "18.5",
+      "field2": "92",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    },
+    {
+      "created_at": "2026-12-23T15:27:36Z",
+      "entry_id": 36493,
+      "field1": "19.0",
+      "field2": "93",
+      "field3": null,
+      "field5": null,
+      "field6": null
+    }
+  ]
+}

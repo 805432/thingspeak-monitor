@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+desktop.ini
+Thumbs.db
+android
+ios
+exports/*.csv
+rules/
+reference_*.png

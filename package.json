@@ -1,0 +1,34 @@
+{
+  "name": "cwa-thingspeak-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "溫溼度資訊監測平台 — 整合 ThingSpeak IoT 多測站即時監控、歷史視覺化與 PWA 離線支援",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "sync:data": "python scripts/thingspeak_tool.py sync",
+    "check:stations": "python scripts/thingspeak_tool.py check",
+    "export:csv": "python scripts/thingspeak_tool.py export",
+    "cap:sync": "npm run build && npx cap sync"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.1.0",
+    "@capacitor/core": "^7.1.0",
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.2"
+  }
+}
