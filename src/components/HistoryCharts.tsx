@@ -217,6 +217,8 @@ export function HistoryCharts({
 
   const [tempBrush, setTempBrush] = useState<BrushRange | null>(null);
   const [humBrush, setHumBrush] = useState<BrushRange | null>(null);
+  const [tempResetSeq, setTempResetSeq] = useState(0);
+  const [humResetSeq, setHumResetSeq] = useState(0);
 
   const resetScopeKey = `${compareMode ? 'cmp' : dataset?.config.id ?? ''}-${dataLen}`;
   useEffect(() => {
@@ -272,52 +274,57 @@ export function HistoryCharts({
 
   return (
     <div className="flex min-h-0 min-w-0 flex-1 flex-col gap-4">
-      {/* 上方圖表：溫度歷史趨勢圖（獨立配色 + 獨立時間滑桿） */}
+      {/* 上方圖表：溫度歷史趨勢圖（獨立配色 + 獨立時間滑桿，雙列固定高度標題避免拖曳跳動） */}
       <section className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-5">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <div>
+        <div className="mb-2.5 shrink-0 space-y-1">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-base font-bold text-slate-800">
               {stationTitle} — 溫度歷史趨勢
             </h3>
-            <p className="text-xs text-slate-500">
-              台灣當地時間 (UTC+8) · 拖曳底部溫度時間滑桿可獨立縮放檢視區間
-            </p>
+
+            <div className="flex flex-wrap items-center gap-2">
+              {!compareMode && (
+                <ChartColorPicker
+                  value={tempColor}
+                  presets={TEMP_COLOR_PRESETS}
+                  onChange={setTempColor}
+                  ariaLabel="溫度折線圖顏色設定"
+                />
+              )}
+
+              {!compareMode &&
+                dataset?.stats.temp.avg !== null &&
+                dataset?.stats.temp.avg !== undefined && (
+                  <span
+                    className="rounded-lg px-2.5 py-1 font-mono text-xs font-semibold"
+                    style={{
+                      backgroundColor: hexToRgba(tempColor, 0.1),
+                      color: tempColor,
+                    }}
+                  >
+                    均溫 {dataset.stats.temp.avg.toFixed(2)}°C
+                  </span>
+                )}
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            {!compareMode && (
-              <ChartColorPicker
-                value={tempColor}
-                presets={TEMP_COLOR_PRESETS}
-                onChange={setTempColor}
-                ariaLabel="溫度折線圖顏色設定"
-              />
-            )}
-
+          <div className="flex min-h-[24px] items-center justify-between gap-2">
+            <p className="text-xs text-slate-500">
+              台灣時間 (UTC+8) · 拖曳底部滑桿可獨立縮放區間
+            </p>
             {isTempZoomed && (
               <button
                 type="button"
-                onClick={() => setTempBrush(null)}
-                className="inline-flex cursor-pointer items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600 transition hover:bg-slate-100"
+                onClick={() => {
+                  setTempBrush(null);
+                  setTempResetSeq((n) => n + 1);
+                }}
+                className="inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600 transition hover:bg-slate-100"
               >
                 <RotateCcw className="h-3 w-3" />
                 <span>重置滑桿 ({tempVisibleCount} 筆)</span>
               </button>
             )}
-
-            {!compareMode &&
-              dataset?.stats.temp.avg !== null &&
-              dataset?.stats.temp.avg !== undefined && (
-                <span
-                  className="rounded-lg px-2.5 py-1 font-mono text-xs font-semibold"
-                  style={{
-                    backgroundColor: hexToRgba(tempColor, 0.1),
-                    color: tempColor,
-                  }}
-                >
-                  均溫 {dataset.stats.temp.avg.toFixed(2)}°C
-                </span>
-              )}
           </div>
         </div>
 
@@ -415,7 +422,7 @@ export function HistoryCharts({
                 )}
                 {showBrush && (
                   <Brush
-                    key={`temp-brush-${resetScopeKey}`}
+                    key={`temp-brush-${resetScopeKey}-${tempResetSeq}`}
                     dataKey="taipeiAxis"
                     height={24}
                     stroke={tempColor}
@@ -441,52 +448,57 @@ export function HistoryCharts({
         </div>
       </section>
 
-      {/* 下方圖表：濕度歷史趨勢圖（獨立配色 + 獨立時間滑桿） */}
+      {/* 下方圖表：濕度歷史趨勢圖（獨立配色 + 獨立時間滑桿，雙列固定高度標題避免拖曳跳動） */}
       <section className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-5">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <div>
+        <div className="mb-2.5 shrink-0 space-y-1">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-base font-bold text-slate-800">
               {stationTitle} — 濕度歷史趨勢
             </h3>
-            <p className="text-xs text-slate-500">
-              相對濕度時間序列 (%) · 拖曳底部濕度時間滑桿可獨立縮放檢視區間
-            </p>
+
+            <div className="flex flex-wrap items-center gap-2">
+              {!compareMode && (
+                <ChartColorPicker
+                  value={humColor}
+                  presets={HUM_COLOR_PRESETS}
+                  onChange={setHumColor}
+                  ariaLabel="濕度折線圖顏色設定"
+                />
+              )}
+
+              {!compareMode &&
+                dataset?.stats.humidity.avg !== null &&
+                dataset?.stats.humidity.avg !== undefined && (
+                  <span
+                    className="rounded-lg px-2.5 py-1 font-mono text-xs font-semibold"
+                    style={{
+                      backgroundColor: hexToRgba(humColor, 0.1),
+                      color: humColor,
+                    }}
+                  >
+                    平均濕度 {dataset.stats.humidity.avg.toFixed(2)}%
+                  </span>
+                )}
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            {!compareMode && (
-              <ChartColorPicker
-                value={humColor}
-                presets={HUM_COLOR_PRESETS}
-                onChange={setHumColor}
-                ariaLabel="濕度折線圖顏色設定"
-              />
-            )}
-
+          <div className="flex min-h-[24px] items-center justify-between gap-2">
+            <p className="text-xs text-slate-500">
+              相對濕度時間序列 (%) · 拖曳底部滑桿可獨立縮放區間
+            </p>
             {isHumZoomed && (
               <button
                 type="button"
-                onClick={() => setHumBrush(null)}
-                className="inline-flex cursor-pointer items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600 transition hover:bg-slate-100"
+                onClick={() => {
+                  setHumBrush(null);
+                  setHumResetSeq((n) => n + 1);
+                }}
+                className="inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600 transition hover:bg-slate-100"
               >
                 <RotateCcw className="h-3 w-3" />
                 <span>重置滑桿 ({humVisibleCount} 筆)</span>
               </button>
             )}
-
-            {!compareMode &&
-              dataset?.stats.humidity.avg !== null &&
-              dataset?.stats.humidity.avg !== undefined && (
-                <span
-                  className="rounded-lg px-2.5 py-1 font-mono text-xs font-semibold"
-                  style={{
-                    backgroundColor: hexToRgba(humColor, 0.1),
-                    color: humColor,
-                  }}
-                >
-                  平均濕度 {dataset.stats.humidity.avg.toFixed(2)}%
-                </span>
-              )}
           </div>
         </div>
 
@@ -584,7 +596,7 @@ export function HistoryCharts({
                 )}
                 {showBrush && (
                   <Brush
-                    key={`hum-brush-${resetScopeKey}`}
+                    key={`hum-brush-${resetScopeKey}-${humResetSeq}`}
                     dataKey="taipeiAxis"
                     height={24}
                     stroke={humColor}

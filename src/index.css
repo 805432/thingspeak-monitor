@@ -20,6 +20,11 @@
   }
 }
 
+/* 移除 Recharts SVG 滑桿點擊時的瀏覽器預設黑框 */
+.recharts-wrapper *:focus {
+  outline: none;
+}
+
 /* 自訂捲軸美化 */
 ::-webkit-scrollbar {
   width: 7px;
