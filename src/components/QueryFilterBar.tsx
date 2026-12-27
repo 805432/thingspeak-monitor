@@ -207,8 +207,8 @@ export function QueryFilterBar({
         </div>
       </div>
 
-      {/* 第二排：查詢模式（最新筆數 vs 自訂台灣時間區間）與資料平均粒度 */}
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+      {/* 第二排：查詢模式與取樣粒度保持同一橫排，節省垂直高度 */}
+      <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-2">
           <div className="inline-flex rounded-lg border border-slate-200 p-0.5 text-xs">
             <button
@@ -252,7 +252,7 @@ export function QueryFilterBar({
             </button>
           </div>
 
-          {query.mode === 'results' ? (
+          {query.mode === 'results' && (
             <div className="flex flex-wrap items-center gap-1">
               {RESULT_PRESETS.map((n) => (
                 <button
@@ -268,40 +268,6 @@ export function QueryFilterBar({
                   {n} 筆
                 </button>
               ))}
-            </div>
-          ) : (
-            <div className="flex w-full flex-wrap items-center gap-1.5 text-xs sm:w-auto">
-              <input
-                type="datetime-local"
-                value={query.startTaipei}
-                min={minTaipei}
-                max={startInputMax}
-                onChange={(e) => handleStartChange(e.target.value)}
-                aria-label="起始台灣時間"
-                className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 sm:flex-none"
-              />
-              <span className="text-slate-400">至</span>
-              <input
-                type="datetime-local"
-                value={query.endTaipei}
-                min={endInputMin}
-                max={maxTaipei}
-                onChange={(e) => handleEndChange(e.target.value)}
-                aria-label="結束台灣時間"
-                className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 sm:flex-none"
-              />
-              <div className="flex flex-wrap gap-1">
-                {[3, 12, 24, 72, 168].map((hrs) => (
-                  <button
-                    key={hrs}
-                    type="button"
-                    onClick={() => applyQuickRangeHours(hrs)}
-                    className="cursor-pointer rounded bg-slate-100 px-2 py-1 text-[11px] font-medium text-slate-600 hover:bg-sky-100 hover:text-[#0B57A4]"
-                  >
-                    近{hrs >= 24 ? `${hrs / 24}天` : `${hrs}時`}
-                  </button>
-                ))}
-              </div>
             </div>
           )}
         </div>
@@ -325,21 +291,56 @@ export function QueryFilterBar({
         </label>
       </div>
 
-      {/* 時間區間模式下顯示該測站有效首尾時間範圍提示 */}
+      {/* 時間區間輸入列 */}
       {query.mode === 'range' && (
-        <div className="mt-2 text-[11px] text-slate-500">
-          可選時間範圍：
-          <span className="font-mono font-medium text-slate-700">
-            {earliestMs ? formatTaipeiMinute(earliestMs) : '測站啟用日'} ～{' '}
-            {formatTaipeiMinute(upperBoundMs)}
-          </span>
-          （已自動鎖定建站前與未來時間；若選中感測器停機未上傳的空窗期則會顯示 0 筆）
+        <div className="mt-2 space-y-1.5">
+          <div className="flex w-full flex-wrap items-center gap-1.5 text-xs">
+            <input
+              type="datetime-local"
+              value={query.startTaipei}
+              min={minTaipei}
+              max={startInputMax}
+              onChange={(e) => handleStartChange(e.target.value)}
+              aria-label="起始台灣時間"
+              className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 sm:flex-none"
+            />
+            <span className="text-slate-400">至</span>
+            <input
+              type="datetime-local"
+              value={query.endTaipei}
+              min={endInputMin}
+              max={maxTaipei}
+              onChange={(e) => handleEndChange(e.target.value)}
+              aria-label="結束台灣時間"
+              className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 sm:flex-none"
+            />
+            <div className="flex flex-wrap gap-1">
+              {[3, 12, 24, 72, 168].map((hrs) => (
+                <button
+                  key={hrs}
+                  type="button"
+                  onClick={() => applyQuickRangeHours(hrs)}
+                  className="cursor-pointer rounded bg-slate-100 px-2 py-1 text-[11px] font-medium text-slate-600 hover:bg-sky-100 hover:text-[#0B57A4]"
+                >
+                  近{hrs >= 24 ? `${hrs / 24}天` : `${hrs}時`}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="text-[11px] text-slate-500">
+            可選範圍：
+            <span className="font-mono font-medium text-slate-700">
+              {earliestMs ? formatTaipeiMinute(earliestMs) : '測站啟用日'} ～{' '}
+              {formatTaipeiMinute(upperBoundMs)}
+            </span>
+            （已自動鎖定建站前與未來時間）
+          </div>
         </div>
       )}
 
       {/* 第三排（可摺疊）：溫度與濕度數值條件過濾 */}
       {showThresholdFilter && (
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-3 text-xs">
+        <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs">
           <div className="flex flex-wrap items-center gap-3">
             <div className="flex items-center gap-1.5">
               <span className="font-semibold text-slate-700">

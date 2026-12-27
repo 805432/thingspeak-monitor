@@ -273,7 +273,7 @@ export function HistoryCharts({
   return (
     <div className="flex min-h-0 min-w-0 flex-1 flex-col gap-4">
       {/* 上方圖表：溫度歷史趨勢圖（獨立配色 + 獨立時間滑桿） */}
-      <section className="flex min-h-0 min-w-0 flex-1 flex-col rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-5">
+      <section className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-5">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="text-base font-bold text-slate-800">
@@ -321,7 +321,7 @@ export function HistoryCharts({
           </div>
         </div>
 
-        <div className="relative min-h-[260px] w-full flex-1">
+        <div className="relative min-h-[250px] w-full flex-1 lg:min-h-0">
           <div className="absolute inset-0">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart
@@ -442,7 +442,7 @@ export function HistoryCharts({
       </section>
 
       {/* 下方圖表：濕度歷史趨勢圖（獨立配色 + 獨立時間滑桿） */}
-      <section className="flex min-h-0 min-w-0 flex-1 flex-col rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-5">
+      <section className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-5">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="text-base font-bold text-slate-800">
@@ -490,7 +490,7 @@ export function HistoryCharts({
           </div>
         </div>
 
-        <div className="relative min-h-[260px] w-full flex-1">
+        <div className="relative min-h-[250px] w-full flex-1 lg:min-h-0">
           <div className="absolute inset-0">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart
