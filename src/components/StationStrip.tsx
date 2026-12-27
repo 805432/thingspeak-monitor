@@ -18,13 +18,13 @@ export function StationStrip({
   onOpenAddChannel,
 }: StationStripProps) {
   return (
-    <section aria-label="選擇地區與測站速覽" className="space-y-3">
+    <section aria-label="選擇地區與測站速覽" className="min-w-0 space-y-3">
       {/* 標題列與下拉快速選擇器 (對應 reference_01 左上「選擇地區」) */}
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-3">
+        <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:flex-none sm:gap-3">
           <label
             htmlFor="region-select"
-            className="flex items-center gap-1.5 text-base font-bold text-[#0B57A4]"
+            className="flex shrink-0 items-center gap-1.5 text-base font-bold text-[#0B57A4]"
           >
             <MapPin className="h-4 w-4" />
             <span>選擇地區</span>
@@ -33,7 +33,7 @@ export function StationStrip({
             id="region-select"
             value={selectedId}
             onChange={(e) => onSelect(e.target.value)}
-            className="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-800 shadow-2xs transition focus:border-[#0B57A4] focus:ring-2 focus:ring-[#0B57A4]/20 focus:outline-none"
+            className="min-w-0 flex-1 cursor-pointer truncate rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-800 shadow-2xs transition focus:border-[#0B57A4] focus:ring-2 focus:ring-[#0B57A4]/20 focus:outline-none sm:flex-none"
           >
             {channels.map((ch) => {
               const ds = datasets[ch.id];
@@ -56,7 +56,7 @@ export function StationStrip({
       </div>
 
       {/* 多測站並排氣象速覽卡 + 新增擴充測站卡 */}
-      <div className="flex gap-3 overflow-x-auto pb-1 sm:grid sm:grid-cols-2 lg:grid-cols-4">
+      <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-1.5 sm:grid sm:snap-none sm:grid-cols-2 sm:overflow-visible sm:pb-0 lg:grid-cols-4">
         {channels.map((ch) => {
           const ds = datasets[ch.id];
           const latest = ds?.latest;
@@ -77,28 +77,28 @@ export function StationStrip({
               key={ch.id}
               type="button"
               onClick={() => onSelect(ch.id)}
-              className={`group relative flex min-w-[215px] cursor-pointer flex-col justify-between rounded-2xl border bg-white p-3.5 text-left transition-all sm:min-w-0 ${
+              className={`group relative flex min-w-[240px] shrink-0 snap-start cursor-pointer flex-col justify-between rounded-2xl border bg-white p-3.5 text-left transition-all sm:min-w-0 sm:shrink ${
                 isSelected
                   ? 'border-[#0B57A4] shadow-md ring-2 ring-[#0B57A4]/25'
                   : 'border-slate-200 hover:border-sky-300 hover:shadow-xs'
               }`}
             >
               <div className="flex items-start justify-between gap-2">
-                <div className="flex items-center gap-2">
+                <div className="flex min-w-0 items-center gap-2">
                   <span
                     className="h-2.5 w-2.5 shrink-0 rounded-full"
                     style={{ backgroundColor: ch.color }}
                   />
-                  <div>
+                  <div className="min-w-0">
                     <div className="flex items-center gap-1.5">
-                      <span className="text-base font-bold text-slate-900">
+                      <span className="truncate text-base font-bold text-slate-900">
                         {ch.alias}
                       </span>
-                      <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] text-slate-500">
+                      <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] text-slate-500">
                         #{ch.id}
                       </span>
                     </div>
-                    <p className="line-clamp-1 font-mono text-[11px] text-slate-500">
+                    <p className="truncate font-mono text-[11px] text-slate-500">
                       {hasCoords
                         ? `${Number(lat).toFixed(4)}, ${Number(lon).toFixed(4)}`
                         : ds
@@ -108,9 +108,9 @@ export function StationStrip({
                   </div>
                 </div>
 
-                {/* 即時在線狀態燈 */}
+                {/* 即時在線狀態燈（加上 shrink-0 whitespace-nowrap 防止手機上「即/時」斷成兩行） */}
                 <span
-                  className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-medium ${
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-medium whitespace-nowrap ${
                     freshness.isLive
                       ? 'bg-emerald-50 text-emerald-700'
                       : freshness.isStale
@@ -151,7 +151,7 @@ export function StationStrip({
         <button
           type="button"
           onClick={onOpenAddChannel}
-          className="flex min-w-[160px] cursor-pointer flex-col items-center justify-center gap-1.5 rounded-2xl border-2 border-dashed border-slate-300 bg-white p-3.5 text-slate-500 transition hover:border-[#0B57A4] hover:text-[#0B57A4] sm:min-w-0"
+          className="flex min-w-[175px] shrink-0 snap-start cursor-pointer flex-col items-center justify-center gap-1.5 rounded-2xl border-2 border-dashed border-slate-300 bg-white p-3.5 text-slate-500 transition hover:border-[#0B57A4] hover:text-[#0B57A4] sm:min-w-0 sm:shrink"
         >
           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-2xs ring-1 ring-slate-200">
             <Plus className="h-4 w-4" />

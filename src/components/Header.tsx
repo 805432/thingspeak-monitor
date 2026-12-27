@@ -26,10 +26,10 @@ export function Header({
 }: HeaderProps) {
   return (
     <header className="sticky top-0 z-30 bg-gradient-to-r from-[#094786] via-[#0E5CAD] to-[#1976D2] text-white shadow-md">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-2.5 sm:flex-wrap sm:gap-3 sm:px-6 sm:py-3">
         {/* 左側品牌標誌 (呼應 reference_01 與中央氣象署官網藍底白字標題列) */}
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/15 shadow-inner ring-1 ring-white/25 backdrop-blur-xs">
+        <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/15 shadow-inner ring-1 ring-white/25 backdrop-blur-xs sm:h-10 sm:w-10">
             <svg
               viewBox="0 0 36 36"
               className="h-7 w-7 text-white"
@@ -54,23 +54,26 @@ export function Header({
               <circle cx="14" cy="11.5" r="2.2" fill="#FDE047" />
             </svg>
           </div>
-          <div>
+          <div className="min-w-0">
             <div className="flex items-center gap-2">
-              <h1 className="text-lg font-bold tracking-wide sm:text-xl">
+              <h1 className="truncate text-base font-bold tracking-wide sm:text-xl">
                 溫溼度資訊監測平台
               </h1>
               <span className="hidden rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-medium tracking-wider text-sky-100 ring-1 ring-white/20 sm:inline-block">
                 台灣時間 UTC+8
               </span>
             </div>
-            <p className="text-xs text-sky-100/85">
+            <p className="hidden text-xs text-sky-100/85 sm:block">
               ThingSpeak 多通道環境感測即時觀測與歷史分析系統
+            </p>
+            <p className="truncate text-[11px] text-sky-100/85 sm:hidden">
+              台灣時間 UTC+8 · 即時觀測
             </p>
           </div>
         </div>
 
         {/* 右側工具與行動操作列 */}
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:flex-wrap sm:gap-2">
           {/* 連線狀態與同步時間 */}
           <div
             className={`hidden items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium ring-1 md:flex ${

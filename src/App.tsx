@@ -74,7 +74,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-900">
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden bg-white text-slate-900">
       <Header
         isRefreshing={isLoading || isRefreshing}
         onRefresh={refreshNow}
@@ -105,15 +105,15 @@ export function App() {
           </div>
         )}
 
-        {/* 主儀表板雙欄等高對齊佈局 (lg:items-stretch + 雙欄內部 flex-col flex-1 確保底部像素級對齊) */}
-        <div className="grid gap-5 lg:grid-cols-12 lg:items-stretch">
+        {/* 主儀表板雙欄等高對齊佈局 (手機 grid-cols-1 + min-w-0 防止橫向撐爆視窗；電腦雙欄等高對齊) */}
+        <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-12 lg:items-stretch">
           {/* 左欄 (5/12)：台灣資料時間 + 溫度橫條卡 + 圓形濕度計卡 + 氣象衍生指標 */}
-          <div className="flex flex-col gap-4 lg:col-span-5">
+          <div className="flex min-w-0 flex-col gap-4 lg:col-span-5">
             {/* 資料時間資訊卡 */}
-            <div className="shrink-0 rounded-2xl border border-slate-200/90 bg-white px-5 py-4 shadow-xs">
-              <div className="flex items-center gap-2.5 text-slate-900">
-                <Clock className="h-5 w-5 shrink-0" />
-                <span className="text-lg font-bold tracking-tight sm:text-xl">
+            <div className="shrink-0 rounded-2xl border border-slate-200/90 bg-white px-4 py-3.5 shadow-xs sm:px-5 sm:py-4">
+              <div className="flex items-center gap-2 text-slate-900 sm:gap-2.5">
+                <Clock className="h-4 w-4 shrink-0 sm:h-5 sm:w-5" />
+                <span className="text-base font-bold tracking-tight sm:text-xl">
                   資料時間：
                   {isLoading && !latest
                     ? '讀取感測資料中...'
@@ -146,8 +146,8 @@ export function App() {
           </div>
 
           {/* 右欄 (7/12)：以左欄自然高度為基準鎖定上下邊界，絕不反向拉伸左欄 */}
-          <div className="lg:relative lg:col-span-7">
-            <div className="flex flex-col gap-4 lg:absolute lg:inset-0">
+          <div className="min-w-0 lg:relative lg:col-span-7">
+            <div className="flex min-w-0 flex-col gap-4 lg:absolute lg:inset-0">
               <div className="shrink-0">
                 <QueryFilterBar
                   query={query}

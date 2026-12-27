@@ -20,23 +20,23 @@ export function HumidityCard({ humidity, delta, summary }: HumidityCardProps) {
   const filledArcLength = totalArcLength * (clampedHum / 100);
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition">
+    <article className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs transition sm:p-5">
       {/* 標題列 (對應 reference_01 水滴圖示 + 濕度) */}
-      <div className="flex items-center justify-between gap-2">
-        <div className="flex items-center gap-3">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-sky-500 dark:bg-sky-950/70 dark:text-sky-400">
-            <Droplets className="h-6 w-6 fill-sky-400/30" />
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-sky-500 sm:h-11 sm:w-11">
+            <Droplets className="h-5 w-5 fill-sky-400/30 sm:h-6 sm:w-6" />
           </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">濕度</h2>
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+              <h2 className="text-base font-bold text-slate-800 sm:text-lg">濕度</h2>
               <span
-                className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${status.badgeClass}`}
+                className={`rounded-full border px-2 py-0.5 text-[11px] font-semibold whitespace-nowrap sm:px-2.5 sm:text-xs ${status.badgeClass}`}
               >
                 {status.shortTag} · {status.label}
               </span>
             </div>
-            <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+            <p className="mt-0.5 text-xs text-slate-500">
               相對濕度圓形儀表 (%)
             </p>
           </div>
@@ -44,7 +44,7 @@ export function HumidityCard({ humidity, delta, summary }: HumidityCardProps) {
 
         {delta !== null && (
           <div
-            className={`inline-flex items-center gap-0.5 text-xs font-semibold ${
+            className={`inline-flex shrink-0 items-center gap-0.5 text-xs font-semibold whitespace-nowrap ${
               delta > 0
                 ? 'text-sky-600 dark:text-sky-400'
                 : delta < 0

@@ -14,11 +14,11 @@ export function TemperatureCard({ temperature, delta, summary }: TemperatureCard
   const mercuryHeight = Math.min(100, Math.max(8, status.barPercent));
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition">
-      <div className="flex items-start justify-between gap-4">
+    <article className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs transition sm:p-5">
+      <div className="flex items-start justify-between gap-2.5 sm:gap-4">
         {/* 左側動態溫度計圖示 + 標題 (對應 reference_01 溫度卡片左上配置) */}
-        <div className="flex items-center gap-3.5">
-          <div className="flex h-16 w-12 shrink-0 items-center justify-center rounded-xl bg-slate-100/90 dark:bg-slate-800">
+        <div className="flex min-w-0 items-center gap-2.5 sm:gap-3.5">
+          <div className="flex h-14 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-100/90 sm:h-16 sm:w-12">
             <svg viewBox="0 0 40 64" className="h-13 w-9" aria-hidden="true">
               {/* 溫度計刻度 */}
               <line x1="27" y1="12" x2="32" y2="12" stroke="#94A3B8" strokeWidth="1.6" strokeLinecap="round" />
@@ -53,24 +53,24 @@ export function TemperatureCard({ temperature, delta, summary }: TemperatureCard
             </svg>
           </div>
 
-          <div>
-            <div className="flex items-center gap-2">
-              <h2 className="text-lg font-bold text-slate-800 dark:text-slate-100">溫度</h2>
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+              <h2 className="text-base font-bold text-slate-800 sm:text-lg">溫度</h2>
               <span
-                className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${status.badgeClass}`}
+                className={`rounded-full border px-2 py-0.5 text-[11px] font-semibold whitespace-nowrap sm:px-2.5 sm:text-xs ${status.badgeClass}`}
               >
                 {status.label}
               </span>
             </div>
-            <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+            <p className="mt-0.5 text-xs text-slate-500">
               攝氏溫度觀測值 (°C)
             </p>
           </div>
         </div>
 
         {/* 右側超大溫度讀值 + 前一筆變化量 */}
-        <div className="text-right">
-          <div className="font-mono text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
+        <div className="shrink-0 text-right">
+          <div className="font-mono text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
             {temperature !== null ? `${temperature.toFixed(1)}°C` : '--°C'}
           </div>
           {delta !== null && (

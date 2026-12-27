@@ -76,17 +76,17 @@ export function QueryFilterBar({
   };
 
   return (
-    <div className="rounded-2xl border border-slate-200/90 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+    <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs sm:p-4">
       {/* 第一排：圖表/表格切換 + 多站比較 + 匯出 CSV */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-slate-100 pb-3 dark:border-slate-800">
-        <div className="inline-flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+      <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-slate-100 pb-3">
+        <div className="flex w-full rounded-xl bg-slate-100 p-1 sm:inline-flex sm:w-auto">
           <button
             type="button"
             onClick={() => onChangeTab('charts')}
-            className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+            className={`inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition sm:flex-none ${
               activeTab === 'charts'
-                ? 'bg-white text-[#0B57A4] shadow-2xs dark:bg-slate-700 dark:text-sky-300'
-                : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+                ? 'bg-white text-[#0B57A4] shadow-2xs'
+                : 'text-slate-600 hover:text-slate-900'
             }`}
           >
             <BarChart3 className="h-3.5 w-3.5" />
@@ -95,10 +95,10 @@ export function QueryFilterBar({
           <button
             type="button"
             onClick={() => onChangeTab('table')}
-            className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+            className={`inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition sm:flex-none ${
               activeTab === 'table'
-                ? 'bg-white text-[#0B57A4] shadow-2xs dark:bg-slate-700 dark:text-sky-300'
-                : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+                ? 'bg-white text-[#0B57A4] shadow-2xs'
+                : 'text-slate-600 hover:text-slate-900'
             }`}
           >
             <Table2 className="h-3.5 w-3.5" />
@@ -106,7 +106,7 @@ export function QueryFilterBar({
           </button>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex w-full flex-wrap items-center gap-1.5 sm:w-auto sm:gap-2">
           {activeTab === 'charts' && stationCount > 1 && (
             <button
               type="button"
@@ -194,7 +194,7 @@ export function QueryFilterBar({
               ))}
             </div>
           ) : (
-            <div className="flex flex-wrap items-center gap-1.5 text-xs">
+            <div className="flex w-full flex-wrap items-center gap-1.5 text-xs sm:w-auto">
               <input
                 type="datetime-local"
                 value={query.startTaipei}
@@ -202,7 +202,7 @@ export function QueryFilterBar({
                   onChangeQuery((p) => ({ ...p, startTaipei: e.target.value }))
                 }
                 aria-label="起始台灣時間"
-                className="rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 sm:flex-none"
               />
               <span className="text-slate-400">至</span>
               <input
@@ -212,9 +212,9 @@ export function QueryFilterBar({
                   onChangeQuery((p) => ({ ...p, endTaipei: e.target.value }))
                 }
                 aria-label="結束台灣時間"
-                className="rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-2 py-1 font-mono text-xs text-slate-800 sm:flex-none"
               />
-              <div className="flex gap-1">
+              <div className="flex flex-wrap gap-1">
                 {[3, 12, 24, 72].map((hrs) => (
                   <button
                     key={hrs}

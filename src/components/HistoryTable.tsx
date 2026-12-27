@@ -49,7 +49,7 @@ export function HistoryTable({ stationAlias, readings }: HistoryTableProps) {
   };
 
   return (
-    <section className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
+    <section className="flex min-h-0 w-full max-w-full min-w-0 flex-1 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-100 px-5 py-3">
         <div>
           <h3 className="text-base font-bold text-slate-800">
