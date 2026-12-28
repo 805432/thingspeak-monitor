@@ -21,6 +21,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -275,12 +276,55 @@ def cmd_icons() -> int:
     return 0
 
 
+def cmd_pack() -> int:
+    """打包乾淨的作業繳交 ZIP（含完整原始碼 + 已編譯 dist/ + 點我本地開啟網頁.bat，排除 node_modules 與私人檔案）。"""
+    dist_index = ROOT_DIR / "dist" / "index.html"
+    if not dist_index.exists():
+        print("[ERROR] 找不到 dist/index.html，請先執行 npm run build 後再打包。", file=sys.stderr)
+        return 1
+
+    # 確保 local_preview.ps1 具備 UTF-8 BOM，避免 Windows PowerShell 5.1 中文亂碼
+    ps1_path = ROOT_DIR / "scripts" / "local_preview.ps1"
+    if ps1_path.exists():
+        raw_ps1 = ps1_path.read_bytes()
+        if not raw_ps1.startswith(b"\xef\xbb\xbf"):
+            ps1_path.write_bytes(b"\xef\xbb\xbf" + raw_ps1)
+
+    out_zip = ROOT_DIR / "溫溼度資訊監測平台_作業繳交包.zip"
+    excluded_dirs = {"node_modules", ".git", "rules", "exports", "android", "ios", "dist-ssr"}
+    excluded_files = {"desktop.ini", "Thumbs.db", ".DS_Store"}
+
+    added_count = 0
+    with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        for item in sorted(ROOT_DIR.rglob("*")):
+            if item.is_dir():
+                continue
+            rel = item.relative_to(ROOT_DIR)
+            parts = set(rel.parts)
+            if parts & excluded_dirs:
+                continue
+            if item.name in excluded_files:
+                continue
+            if item.suffix.lower() == ".zip":
+                continue
+            if item.name.startswith("reference_") and item.suffix.lower() == ".png":
+                continue
+
+            arcname = f"thingspeak-monitor/{rel.as_posix()}"
+            zf.write(item, arcname=arcname)
+            added_count += 1
+
+    size_kb = out_zip.stat().st_size / 1024.0
+    print(f"[OK] 作業繳交包已產生: {out_zip.name} (共 {added_count} 個檔案, {size_kb:.1f} KB)")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="ThingSpeak 溫溼度監測輔助 CLI 工具")
     parser.add_argument(
         "action",
-        choices=["check", "sync", "export", "icons"],
-        help="執行動作: check(檢測), sync(同步離線快照), export(匯出CSV), icons(產生PWA圖示)",
+        choices=["check", "sync", "export", "icons", "pack"],
+        help="執行動作: check(檢測), sync(同步離線快照), export(匯出CSV), icons(產生PWA圖示), pack(打包作業ZIP)",
     )
     parser.add_argument("--results", type=int, default=120, help="每個測站讀取筆數 (預設 120)")
     args = parser.parse_args()
@@ -293,6 +337,8 @@ def main() -> int:
         return cmd_export(args.results)
     if args.action == "icons":
         return cmd_icons()
+    if args.action == "pack":
+        return cmd_pack()
     return 0
 
 

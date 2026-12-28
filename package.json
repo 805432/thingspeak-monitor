@@ -11,6 +11,7 @@
     "sync:data": "python scripts/thingspeak_tool.py sync",
     "check:stations": "python scripts/thingspeak_tool.py check",
     "export:csv": "python scripts/thingspeak_tool.py export",
+    "pack:zip": "npm run build && python scripts/thingspeak_tool.py pack",
     "cap:sync": "npm run build && npx cap sync"
   },
   "dependencies": {

@@ -10,3 +10,4 @@ ios
 exports/*.csv
 rules/
 reference_*.png
+*.zip
